@@ -1,0 +1,14 @@
+
+
+@import "tailwindcss";
+
+/* Your minimal base styles */
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #2F2F2F;
+}
+
+body {
+  margin: 0;
+  background: #F7F7F3;
+}
